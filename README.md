@@ -10,7 +10,7 @@
 
 * Designing **production-style APIs**
 * Databases: how queries, indexes, and connections really work
-* Authentication & security basics (JWT, OAuth2, rate limiting)
+* Authentication & security basics (JWT, OAuth2, rate limiting,MFA(TOTP))
 * Monitoring & observability (metrics > vibes)
 * Strengthening **DSA only where it matters for real systems**
 
