@@ -1,6 +1,6 @@
 ## 👋 Hi, I’m Vaibhav
 
-* Computer Science student focused on **backend systems, APIs, and low-level understanding**
+* Computer Science Grad focused on **backend systems, APIs, and low-level understanding**
 * I care more about **how things work** than shiny frameworks
 * Daily driver: **Linux**, terminal-first workflow
 * I like building things end-to-end and then **breaking them to understand internals**
